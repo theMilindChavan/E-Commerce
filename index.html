@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Shopcart.com</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <nav>
+        <div class="navbar">
+            <ul>
+                <img src="/image/Shopcart.png" alt="logo" id="logo">
+            </ul>
+            <ul>
+                <h3 id="greet">Good</h3>
+            </ul>
+            <ul id="search-list">
+                <input type="search" id="search" placeholder="Search for product, brand, or more .." onkeyup="searchProducts()">
+
+                <button id="search-btn"><img src="/image/serach.png" alt=""></button>
+            </ul>
+          
+            <ul id="cart-list">
+                <a href="cart.html">
+                <img src="/image/cart.png" id="cart">
+                <h3 id="count">0</h3>
+                </a>
+            </ul>
+                
+            <ul>
+                <a href="signup.html"><button id="signup">Sign Up</button></a>
+            </ul>
+            <ul>
+                <a href="signin.html"><button id="signin">Sign in</button></a>
+            </ul>
+        </div>
+    </nav>
+    <main>
+        <div id="coursol">
+            <img src="https://img.freepik.com/free-vector/happy-diwali-offer-coupon-greeting-banner_1017-39997.jpg?t=st=1728325119~exp=1728328719~hmac=706c9064341b3320d4296566dc2e61c1d542bf9634a985f6f6e64128795d73c6&w=1380" id="img" alt="Carousel Image">
+        </div>
+        <div class="product">
+        <div id="block1" class="block">
+        <h2>BlockBuster Deals</h2>
+        <div class="items">
+            <div class="card-group">
+                <center>
+                <div class="card-img">
+                    <img src="https://www.reliancedigital.in/medias/Apple-iPhone-16-Pro-494423056-i-1-1200Wx1200H?context=bWFzdGVyfGltYWdlc3wyMDQwNjR8aW1hZ2UvanBlZ3xpbWFnZXMvaDE3L2hjYy8xMDE5NTgwMjY1MjcwMi5qcGd8NzZiYzRiMjQ0MTA4YzcyYzA5ODdiYTkxNzM5NWY3NGEyZjI2YmI4YjJjNzcwZDZjYjA1NzAyYWQ3NTBiNjExYQ" alt="">
+
+                </div>
+                <div class="card-dts">
+                    <div class="name">
+                    <h4>Iphone 16 Pro Max</h4>
+                    <h5>256 GB ROM
+                        17.53 cm (6.9 inch) Super Retina XDR Display
+                        48MP + 48MP + 12MP | 12MP Front Camera
+                        A18 Pro Chip</h5>
+                </div>
+                <div class="links">
+                    <div class="buttons">
+                        <a href="template.html" onclick="show(this.id)" id="12"><button>Buy Now</button></a>
+                        <a class="cartAdd" onclick="cartAdd(this.id)" id="12"><button>Add To Cart</button></a>
+                    </div>
+                </div>
+            </center>
+            </div>
+            <div class="card-group">
+                <center>
+                <div class="card-img">
+                    <img src="https://m.media-amazon.com/images/I/5134E0Z7iwL._SY741_.jpg" alt="">
+
+                </div>
+                <div class="card-dts">
+                    <div class="name">
+                    <h4>Whirlpool 184 L 2 Star </h4>
+                    <h5>Whirlpool 184 L 2 Star Direct-Cool Single Door Refrigerator (205 WDE PRM 2S SAPPHIRE BLOOM-Z, 2023 Model) </h5>
+                </div>
+                <div class="links">
+                    <div class="buttons">
+                    <a href="template.html" onclick="show(this.id)" id="13"><button>Buy Now</button></a>
+                    <a  class="cartAdd" onclick="cartAdd(this.id)" id="13"><button>Add To Cart</button></a>
+                    </div>
+                </div>
+            </center>
+            </div>
+
+            <div class="card-group">
+                <center>
+                <div class="card-img">
+                    <img src="https://m.media-amazon.com/images/I/51rpbVmi9XL._SX522_.jpg" alt="">
+
+                </div>
+                <div class="card-dts">
+                    <div class="name">
+                    <h4>Sony WH-CH720N</h4>
+                    <h5> Sony WH-CH720N, Wireless Over-Ear Active Noise Cancellation Headphones with Mic, up to 35 Hours Playtime.</h5>
+                </div>
+                <div class="links">
+                    <div class="buttons">
+                        <a href="template.html" onclick="show(this.id)" id="14"><button>Buy Now</button></a>
+                        <a class="cartAdd" onclick="cartAdd(this.id)" id="14"><button>Add To Cart</button></a>
+                        </div>
+                </div>
+            </center>
+            </div>
+            <div class="card-group">
+                <center>
+                <div class="card-img">
+                    <img src="https://m.media-amazon.com/images/I/71MwDnn-ZaL._SX679_.jpg" alt="">
+
+                </div>
+                <div class="card-dts">
+                    <div class="name">
+                    <h4>Redmi Samrt Fire tv </h4>
+                    <h5>
+                        Operating System: FireTv OS 7
+                        Resolution: HD Ready 1366 x 768 Pixels
+                        Sound Output: 20 W
+                        Refresh Rate: 60 Hz </h5>
+                </div>
+                <div class="links">
+                    <div class="buttons">
+                        <a href="template.html" onclick="show(this.id)" id="15"><button>Buy Now</button></a>
+                        <a  class="cartAdd" onclick="cartAdd(this.id)" id="15"><button>Add To Cart</button></a>
+                        </div>
+                </div>
+            </center>
+            </div>
+            <div class="card-group">
+                <center>
+                <div class="card-img">
+                    <img src="https://m.media-amazon.com/images/I/31P5MqaytiL._SX300_SY300_QL70_FMwebp_.jpg" alt="">
+
+                </div>
+                <div class="card-dts">
+                    <div class="name">
+                    <h4>Sony Dolby Audio Soundbar</h4>
+                    <h5>Soundbar for TV with 5(600W, Bluetooth & USB Connectivity, HDMI & Optical Connectivity, Sound Mode).</h5>
+                </div>
+                <div class="links">
+                    <div class="buttons">
+                        <a href="template.html" onclick="show(this.id)" id="16"><button>Buy Now</button></a>
+                        <a   onclick="cartAdd(this.id)" id="16"><button >Add To Cart</button></a>
+                        </div>
+                </div>
+            </center>
+            </div>
+            <div class="card-group">
+                <center>
+                <div class="card-img">
+                    <img src="https://m.media-amazon.com/images/I/61fTfbdaszL._AC_UY327_FMwebp_QL65_.jpg" alt="">
+
+                </div>
+                <div class="card-dts">
+                    <div class="name">
+                   <h4>Fire-Boltt Ninja Call Pro </h4>
+                    <h5>Max 51.05mm (2.01 inch) Display Smart Watch, Bluetooth Calling, 120+ Sports Modes, Health Suite, Voice Assistance (Black)</h5>
+                </div>
+                <div class="links">
+                    <div class="buttons">
+                        <a href="template.html" onclick="show(this.id)" id="17"><button>Buy Now</button></a>
+                        <a  onclick="cartAdd(this.id)" id="17"><button>Add To Cart</button></a>
+                        </div>
+            </center>
+            </div>       
+        </div> 
+        <!-- items -->
+        </div>  
+        <!-- block1 -->
+         <div id="block2" class="block">
+            <h2>SmartPhone Corner</h2>
+            <div class="items" id="items2">
+                
+                <div class="card-group" id="0" onclick="show(this.id)">
+                    <a href="template.html" >
+                    <center>
+                    <div class="card-img">
+                        <img src="https://m.media-amazon.com/images/I/61DjMd76QnL._SX679_.jpg">
+    
+                    </div>
+                    <div class="card-dts">
+                        <div class="name">
+                        <h4>Apple iPhone 16 (128 GB) - Pink</h4>
+                        <h5>iPhone 16. Built for Apple Intelligence. Featuring Camera Control. 48 MP Fusion camera. Five vibrant colours. And A18 chip.</h5>
+                    </div>
+                </center>
+            </a>
+                </div>
+           
+
+           
+                <div class="card-group" id="1"  onclick="show(this.id)">
+                    <a href="template.html" >
+                    <center>
+                    <div class="card-img">
+                        <img src="https://rukminim2.flixcart.com/image/416/416/xif0q/mobile/5/i/7/-original-imahfu766ybd5h4z.jpeg?q=70&crop=falseg" alt="" id="product" id="sg24">
+    
+                    </div>
+                    <div class="card-dts">
+                        <div class="name">
+                        <h4>SAMSUNG Galaxy S24 Ultra 5G (Titanium Gray)</h4>
+                        <h5>
+                            12 GB RAM | 256 GB ROM
+                            17.27 cm (6.8 inch) Quad HD+ Display
+                            200MP + 50MP + 12MP + 10MP | 12MP Front Camera
+                            5000 mAh Battery
+                            Snapdragon 8 Gen 3 Processor</h5>
+                    </div>    
+                </center>
+            </a>
+                </div>
+                
+
+               
+                <div class="card-group" id="2"  onclick="show(this.id)">
+                    <a href="template.html" >
+                    <center>
+                    <div class="card-img">
+                        <img src="https://m.media-amazon.com/images/I/41VClY6-kAL._SX300_SY300_QL70_FMwebp_.jpg" alt="" id="oppo">
+    
+                    </div>
+                    <div class="card-dts">
+                        <div class="name">
+                        <h4>OPPO A3 5G (Nebula Red, 6GB RAM, 128GB Storage)</h4>
+                        <h5>
+                            8 GB RAM | 128 GB ROM | Expandable Upto 2 TB
+                            17.02 cm (6.7 inch) Full HD+ Display
+                            64MP + 8MP + 2MP | 32MP Front Camera
+                            </h5>
+                    </div>
+                </center>
+            </a>
+
+                </div>
+                
+              
+                <div class="card-group" id="3"  onclick="show(this.id)">
+                    <a href="template.html" >
+                    <center>
+                    <div class="card-img">
+                        <img src="https://m.media-amazon.com/images/I/61BxKJrnbdL._SX679_.jpg" alt="" id="iq">
+    
+                    </div>
+                    <div class="card-dts">
+                        <div class="name">
+                        <h4>IQOO Z9s 5G (Titanium Matte, 128 GB)  (8 GB RAM)</h4>
+                        <h5>8 GB RAM | 128 GB ROM
+                            17.2 cm (6.77 inch) Display
+                            50MP Rear Camera
+                            5500 mAh Battery </h5>
+                        
+                    </div> 
+                </center>
+            </a>
+                </div>
+                
+
+                
+                <div class="card-group" id="4"  onclick="show(this.id)">
+                    <a href="template.html">
+                    <center>
+                    <div class="card-img">
+                        <img src="https://media-ik.croma.com/prod/https://media.croma.com/image/upload/v1713362564/Croma%20Assets/Communication/Mobiles/Images/306355_0_dj6pwk.png?tr=w-640" alt="" id="vivo">
+    
+                    </div>
+                    <div class="card-dts">
+                        <div class="name">
+                        <h4>Vivo T3x 5G (Crimson Bliss, 128 GB) (6 GB RAM)</h4>
+                        <h5>6 GB RAM | 128 GB ROM | Expandable Upto 1 TB
+                            17.07 cm (6.72 inch) Full HD+ Display
+                            50MP + 2MP | 8MP Front Camera
+                            6000 mAh Battery
+                            6 Gen 1 Processor</h5>
+                    </div>
+                </center>
+            </a>
+                </div>
+               
+
+            
+                <div class="card-group" id="5"  onclick="show(this.id)">
+                    <a href="template.html" >
+                    <center>
+                    <div class="card-img">
+                        <img src="https://m.media-amazon.com/images/I/71qjUzUt+ML._SX679_.jpg" alt="" id="op">
+    
+                    </div>
+                    <div class="card-dts">
+                        <div class="name">
+                       <h4>OnePlus 11R 5G (Galactic Silver, 256 GB)  (16 GB RAM)</h4>
+                        <h5>
+                            16 GB RAM | 256 GB ROM
+                            17.02 cm (6.7 inch) Display
+                            50MP Rear Camera | 16MP Front Camera
+                            5000 mAh Battery.</h5>
+                    </div>
+                </center>
+            </a> 
+                </div>
+                      
+            </div>
+            <!-- items2  -->
+         </div>
+         <!-- block2 -->
+          <div>
+            <div id="block3" class="block" >
+                <h2 style="color: rgb(0, 0, 0);">Best Deals on Laptops</h2>
+                <div class="items" id="items2">
+                    <div class="card-group" id="6"  onclick="show(this.id)">
+                        <center>
+                        <a href="template.html">
+                        <div class="card-img">
+                            <img src="https://m.media-amazon.com/images/I/71YG+VrvrTL._SX679_.jpg" alt="">
+        
+                        </div>
+                        <div class="card-dts">
+                            <div class="name">
+                            <h4>Apple MacBook Air 13″</h4>
+                            <h5> Laptop with M3 chip: 34.46 cm (13.6″) Liquid Retina Display, 8GB Unified Memory, 256GB SSD Storage, Backlit Keyboard, 1080p FaceTime HD Camera, Touch ID- Starlight</h5>
+                        </div>
+                    </a>
+                      
+                    </center>
+                    </div>
+                    <div class="card-group" id="7"  onclick="show(this.id)">
+                        <center>
+                            <a href="template.html">
+                        <div class="card-img">
+                            <img src="https://m.media-amazon.com/images/I/71mruAvDR7L._SX679_.jpg" alt="">
+        
+                        </div>
+                        <div class="card-dts">
+                            <div class="name">
+                            <h4>HP Laptop 15s,
+                            </h4>
+                            <h5>HP Laptop 15s, 12th Gen Intel Core i3, 15.6-inch (39.6 cm), 8GB DDR4, 512GB SSD, Thin & Light, Dual Speakers (Win 11, MSO 2021, Silver, 1.69 kg), fq5007TU / FQ5327TU</h5>
+                        </div>
+                    </a>
+                    </center>
+                    </div>
+        
+                    <div class="card-group" id="8"  onclick="show(this.id)">
+                        <center>
+                            <a href="template.html">
+                        <div class="card-img">
+                            <img src="https://m.media-amazon.com/images/I/61+4uIceaAL._SX679_.jpg" alt="">
+        
+                        </div>
+                        <div class="card-dts">
+                            <div class="name">
+                            <h4>Dell 15 Thin & Light Laptop</h4>
+                            <h5>
+                                Intel Core i5-1235U Processor/16GB DDR4+512GB SSD/Intel UHD Graphics/15 Inch (38cm) FHD Display/Windows 11 /</h5>
+                        </div>
+                       </div>
+                       </a>
+                    </center>
+                    </div>
+                    <div class="card-group" id="9"  onclick="show(this.id)">
+                        <center>
+                            <a href="template.html">
+                        <div class="card-img">
+                            <img src="https://m.media-amazon.com/images/I/61qlqvTsocL._SX522_.jpg" alt="">
+        
+                        </div>
+                        <div class="card-dts">
+                            <div class="name">
+                            <h4>Acer Aspire 3 Laptop </h4>
+                            <h5>Intel Core Celeron N4500 Processor Laptop (8 GB LPDDR4X SDRAM/256 GB SSD/Win11 Home/38 WHR/HD Webcam) A325-45 with 39.63 cm (15.6") HD Display, Pure Silver, 1.5 KG </h5>
+                        </div>
+                      </div>
+                      </a>
+                    </center>
+                    </div>
+                    <div class="card-group" id="10"  onclick="show(this.id)">
+                        <center>
+                            <a href="template.html">
+                        <div class="card-img">
+                            <img src="https://m.media-amazon.com/images/I/717T8n-UuML._SX522_.jpg" alt="">
+        
+                        </div>
+                        <div class="card-dts">
+                            <div class="name">
+                            <h4>ASUS Vivobook 15</h4>
+                            <h5>
+                                Intel Core i5-12500H 12th Gen, 15.6" (39.62 cm) FHD, Thin and Light Laptop (16GB RAM/512GB/Win11/Office 2021/Silver/1.7 kg), X1502ZA-EJ542WS</h5>
+                        </div>
+                       </div>
+                       </a>
+                    </center>
+                    </div>
+                    <div class="card-group" id="11"  onclick="show(this.id)">
+                        <center>
+                            <a href="template.html">
+                        <div class="card-img">
+                            <img src="https://m.media-amazon.com/images/I/815ZvsHky7L._SX522_.jpg" alt="">
+        
+                        </div>
+                        <div class="card-dts">
+                            <div class="name">
+                           <h4>Lenovo LOQ 2024 </h4>
+                            <h5>
+                                Intel Core i5-13450HX 15.6" (39.6cm) 144Hz 300Nits FHD IPS Gaming Laptop (16GB/512GB SSD/Win 11/NVIDIA RTX 4050 6GB Graphics/MSO 21/1Yr ADP Free</h5>
+                        </div>
+                        </div>
+                        <a href="template.html">
+                       
+                    </center>
+                    </div>       
+                </div>
+                <!-- items2  -->
+             </div>
+          </div>
+        </div>
+    <div class="empty">
+        <h5> 2024,shopcart.com</h5>
+    </div>
+    </main>
+    <script src="products.js"></script>
+    <script src="script.js"></script>
+    <script>
+          window.onload=timer()
+          var Index = 0;
+            const arr = [ 
+            "https://img.freepik.com/free-vector/indian-festival-happy-diwali-offer-banner-with-diya-design_1017-40075.jpg?t=st=1728062162~exp=1728065762~hmac=52d97c6b94289ab7413cbe45a45f9513d6b22f1b3f520fb60632e746b4f89f75&w=1380",
+            "https://img.freepik.com/free-vector/happy-diwali-sale-banner-with-glowing-diya-lights-design_1017-34305.jpg?t=st=1728062143~exp=1728065743~hmac=069976b5f2320f8bb2060d9ae864409505d79193721533d632b6c6ea271d8ece&w=1380",
+            "https://img.freepik.com/free-vector/happy-diwali-biggest-sale-offer-banner-with-lantern_1017-40374.jpg?t=st=1728062299~exp=1728065899~hmac=43668603ae7d7c63b9cb0af22e48f6fbf8e31ef1037f14f71e98788b1c9e3a06&w=1380",
+            "https://img.freepik.com/free-vector/happy-diwali-diya-purple-sale-banner_1017-21630.jpg?t=st=1728062126~exp=1728065726~hmac=f88a471ca01f3e4ff5a96e686b91626bda299ae8981b79941e3ab97d7eb53c5b&w=1380",
+            "https://img.freepik.com/free-vector/diwali-mega-sale-offer-festival-banner_1017-21629.jpg?t=st=1728062101~exp=1728065701~hmac=7a83dd47b56b3fd114a04e19798bb9dbfcb92e89014929aa07744043b362202d&w=1380"
+        ];
+        
+        function timer() {
+            setInterval(slideshow, 4000);
+        }
+
+        function slideshow() {
+            document.getElementById("img").style.opacity = 0; 
+            setTimeout(() => {
+                Index = (Index + 1) % arr.length;
+                document.getElementById("img").src = arr[Index]; 
+                document.getElementById("img").style.opacity = 1; 
+            }, 500); 
+           }
+       
+    </script>
+</body>
+</html>

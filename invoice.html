@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invoice</title>
+    <style>
+        * {
+        font-family: 'Playfair Display', serif;
+        font-weight: normal;
+    }
+       html, body {
+            height: 100%;
+            width: 100%;
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        h1, h4 {
+            margin: 0;
+            padding: 10px 0;
+        }
+
+        #inc {
+            font-size: 36px;
+            font-weight: bold;
+        }
+
+        #price, #dis, #dc {
+            font-size: 20px;
+            font-weight: normal;
+        }
+
+        .line {
+            margin: 2px 0;
+            border-bottom: 2px dashed #00000024;
+            width: 400px;
+        }
+
+        .total {
+            font-size: 20px;
+            color: #333;
+            font-weight: 600;
+        }
+        #info{
+            font-weight:500;
+            font-size:18px;
+        }
+
+        button {
+            margin-top: 20px;
+            padding: 15px 15px;
+            font-size: 16px;
+            cursor: pointer;
+            background-color: #000000;
+            color: rgb(255, 255, 255);
+            border: none;
+            border-radius: 5px;
+            margin-left: 120px;
+        }
+
+        button:hover {
+            background-color: #00000092;
+        }
+        .inv{
+            padding: 10px;
+            border: solid 2px rgba(255, 255, 255, 0.523);
+            box-sizing: border-box;
+            box-shadow: 0px 0px 8px 0px rgba(0, 0, 0, 0.49);
+        }
+    </style>
+</head>
+<body>
+    <div class="inv">
+    <h1 id="inc" align="center">Invoice</h1>
+    <h4 id="price">Price :        ₹</h4>
+    <h4 id="dis">Discount :   -₹</h4>
+    <h4 id="dc">Delivery Charges : </h4>
+    <div class="line"></div>
+    <h4 class="total" id="total">Total Amount: ₹</h4>
+    <div class="line"></div>
+    <h4 id="info"></h4>
+    <button onclick="download()">Download Invoice</button>
+</div>
+
+    <script>
+        window.onload;
+        var price=parseFloat(localStorage.getItem("total"));
+        var discount=Math.floor((price*20)/100);
+        var dcharge=0;
+        var amount=price-discount;
+        if(price<10000){
+            dcharge=500;
+            amount=amount+500;
+            document.getElementById("dc").innerHTML+="+₹"
+        }
+        else{
+            document.getElementById("dc").style.color = "green";
+            dcharge="Free delivery";
+        }
+     
+        document.getElementById("price").innerHTML+=price;
+        document.getElementById("dis").innerHTML+=discount+" (20%)";
+        document.getElementById("dc").innerHTML+=dcharge;
+        document.getElementById("total").innerHTML+=amount
+        document.getElementById("dis").style.color="red"
+        document.getElementById("info").style.color="green";
+        document.getElementById("info").innerHTML=`Congratulations ! You Have Saved ₹${discount} on This order`
+
+
+        function download(){
+            window.print();
+            window.close()
+            alert("inovice saved sucessfully ! ")
+        }
+    </script>
+</body>
+</html>

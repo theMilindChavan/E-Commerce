@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Shospite.in/product</title>
+      <link rel="stylesheet" href="/css/product.css">
+</head>
+
+<body>
+    <nav>
+        <div class="navbar">
+            <ul>
+                <img src="/image/Shopcart.png" alt="logo" id="logo">
+            </ul>
+            <ul>
+                <h3 id="greet">Good</h3>
+            </ul>
+            <ul id="search-list">
+                <input type="search" id="search" placeholder="Serach for product, brand or more .. ">
+                <button id="search-btn"><img src="/image/serach.png" alt=""></button>
+            </ul>
+            <a href="cart.html">
+                <ul id="cart-list">
+
+                    <img src="/image/cart.png" id="cart">
+                    <h3 id="count">0</h3>
+                </ul>
+            </a>
+
+            <ul>
+                <a href="signup.html"><button id="signup">Sign Up</button></a>
+            </ul>
+            <ul>
+                <a href="signin.html"><button id="signin">Sign in</button></a>
+            </ul>
+        </div>
+    </nav>
+    <main>
+        <div class="product">
+            <div class="product-img">
+                <img src="" alt="" id="img">
+            </div>
+            <div class="discription">
+                <h2 id="name"></h2>
+                <h2 id="price">Price : ₹</h2>
+                <h2>Features : <br></h2>
+                <h3 id="feature"></h3>
+                <h2>Specifications</h2>
+                <h3 id="specs"></h3>
+                <div class="buttons">
+                    <button onclick="buy()">Buy Now</button>
+                    <button id="btn" onclick="cartAdd(localStorage.getItem('id'))">Add To Cart</button>
+                </div>
+
+            </div>
+        </div>
+    </main>
+</body>
+<script src="products.js"></script>
+<script src="script.js"></script>
+<script>
+    window.onload;
+    document.getElementById("img").src = localStorage.getItem("image");
+    document.getElementById("name").innerHTML = localStorage.getItem("name");
+    document.getElementById("price").innerHTML += localStorage.getItem("total")
+    document.getElementById("feature").innerHTML += localStorage.getItem("features");
+    document.getElementById("specs").innerHTML += localStorage.getItem("specs");
+</script>
+
+</html>

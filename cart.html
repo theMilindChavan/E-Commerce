@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Shospite/cart</title>
+    <link rel="stylesheet" href="/css/cart.css">
+       
+</head>
+
+<body>
+    <nav>
+        <div class="navbar">
+            <ul>
+                <img src="/image/Shopcart.png" alt="logo" id="logo">
+            </ul>
+            <ul>
+                <h3 id="greet">Good</h3>
+            </ul>
+            <ul id="search-list">
+                <input type="search" id="search" placeholder="Search for product, brand or more .. ">
+                <button id="search-btn"><img src="/image/serach.png" alt=""></button>
+            </ul>
+
+            <ul id="cart-list">
+                <img src="/image/cart.png" id="cart">
+                <h3 id="count">0</h3>
+            </ul>
+
+            <ul>
+                <a href="signup.html"><button id="signup">Sign Up</button></a>
+            </ul>
+            <ul>
+                <a href="signin.html"><button id="signin">Sign in</button></a>
+            </ul>
+        </div>
+    </nav>
+
+<div class="exe">
+    <main id="main">   
+
+    </main>
+    <div class="price-details">
+        <div class="dts">
+        <h2>Price Details</h2>
+        </div>
+        <div class="dts2">
+        <h2 id="pricedts">Total Price : ₹0.00</h2>
+        <button onclick="buy()">Place Order</button>
+        </div>    
+    </div>
+</div>
+
+</body>
+<script src="products.js"></script>
+<script src="script.js"></script>
+<script>
+    var con = parseInt(localStorage.getItem("arraylength"));
+    var total = 0;
+    var amounts = Array(con).fill(1); 
+
+    for(var a = 0; a < con; a++) {
+        document.getElementById("main").innerHTML += `
+        <div class="container">
+            <div class="content">
+                <div class="item-img">
+                    <img src="" alt="" id="img${a}">
+                </div>
+                <div class="info">
+                    <h2 id="name${a}">Product Name : </h2>
+                    <h2 id="price${a}">Price : ₹</h2> 
+                    <div class="amt">
+                        <button class="amount :" id="${a}" onclick="add(${a})">+</button>
+                        <h2 id="amount${a}">1</h2>
+                        <button class="amount" id="${a}" onclick="sub(${a})">-</button>
+                    </div>     
+                </div>
+            </div>
+        </div>`;
+    }
+
+    for (var c = 0; c < con; c++) {
+        document.getElementById(`img${c}`).src = localStorage.getItem(`cartItemImage${c}`);
+        document.getElementById(`name${c}`).innerHTML += localStorage.getItem(`cartItemName${c}`);
+        document.getElementById(`price${c}`).innerHTML += localStorage.getItem(`cartItemPrice${c}`);
+    }
+
+    function add(id) {
+        amounts[id]++;
+        document.getElementById(`amount${id}`).innerHTML = amounts[id];
+        updateTotal();
+    }
+
+    function sub(id) {
+        if (amounts[id] > 1) {
+            amounts[id]--;
+            document.getElementById(`amount${id}`).innerHTML = amounts[id];
+            updateTotal();
+        }
+    }
+
+    function updateTotal() {
+        total = 0;
+        for (let i = 0; i < con; i++) {
+            let price = parseFloat(localStorage.getItem(`cartItemPrice${i}`));
+            total += price * amounts[i];
+        }
+        document.getElementById('pricedts').innerHTML = `Total Price: ₹${total}`;
+        localStorage.setItem("total",total)
+    }
+
+    window.onload = updateTotal; 
+</script>
+
+</html>
